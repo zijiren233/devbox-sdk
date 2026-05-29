@@ -62,7 +62,7 @@
   },
   "dependencies": {
     "devbox-shared": "file:../shared",
-    "ws": "^8.18.3"
+    "ws": "^8.20.1"
   },
   "devDependencies": {
     "@types/node": "^20.14.10",
